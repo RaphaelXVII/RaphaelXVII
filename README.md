@@ -4,7 +4,7 @@ Computer Science (B.A.) student at Florida International University in Miami, gr
 
 I build full-stack apps and APIs, and I contributed the test suite for a SOAP feature in BoxLang, an open-source JVM language. When I am not coding, I play soccer, explore the city, and listen to Frank Ocean.
 
-**Current role:** Super Intelligence Engineer / Tesla AI at Tesla · Miami, FL · February 2026 – Present
+**Current role:**  Engineer / Tesla AI at Tesla · Miami, FL · February 2026 – Present
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-raphaelxvii.github.io-111111?style=flat&logo=githubpages&logoColor=white)](https://raphaelxvii.github.io/myWebsite/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-raphaeltalonfiu-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphaeltalonfiu)
